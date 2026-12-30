@@ -22,7 +22,7 @@ dependencies = [
 
 [dependency-groups]
 train = [
-    "pyarrow>=17",
+    "pyarrow>=26.0.1",
     "matplotlib>=3.9",
     "mlflow>=3.17.0",
 ]
